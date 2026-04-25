@@ -1,0 +1,32 @@
+import RecordList from "./RecordList";
+import styles from "./ListingSection.module.css";
+import { useState } from "react";
+
+function ListingSection(props) {
+  const { allRecords } = props;
+  const [currentDate, setCurrentDate] = useState(new Date());
+  const dateChangeHandler = (event) => {
+    setCurrentDate(new Date(event.target.value));
+  };
+  const dateFillter = (record) => {
+    record.date.getDate() === currentDate.getDate() &&
+      record.date.getMonth() === currentDate.getMonth() &&
+      record.date.getFullYear === currentDate.getFullYear();
+  };
+  return (
+    <>
+      <label className={styles["listing-picker-label"]} htmlFor="listingDate">
+        Select date:
+      </label>
+      <input
+        className={styles["listing-picker-input"]}
+        type="date"
+        id="listingDate"
+        value={currentDate.toISOString().split("T")[0]}
+        onChange={dateChangeHandler}
+      />
+      <RecordList records={allRecords} />
+    </>
+  );
+}
+export default ListingSection;

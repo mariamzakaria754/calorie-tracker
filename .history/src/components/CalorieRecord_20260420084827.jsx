@@ -1,0 +1,23 @@
+import "../components/CalorieRecord.css";
+import CalorieRecordDate from "./CalorieRecordDate";
+import StyleRecordCell from "./StyledRecordCell";
+const CalorieRecord = (props) => {
+  //   const recordDate = new Date(2026, 3, 19);
+  //   const meal = "Breakfast";
+  //   const content = "Eggs + Beans";
+  //   const calories = 340;
+
+  return (
+    <ul className="record">
+      <li>
+        <CalorieRecordDate date={props.date} />
+      </li>
+      <li>{props.meal}</li>
+      <li>{props.content}</li>
+      <li className="record-calories">
+        <StyleRecordCell> {props.calories}</StyleRecordCell>
+      </li>
+    </ul>
+  );
+};
+export default CalorieRecord;

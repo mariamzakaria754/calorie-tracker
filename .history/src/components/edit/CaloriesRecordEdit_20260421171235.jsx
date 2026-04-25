@@ -1,0 +1,48 @@
+import { useState } from "react";
+import "./CaloriesRecordEdit.css";
+
+function CaloriesRecordEdit() {
+  [dateValue, setDateValue] = useState();
+  [mealValue, setMealValue] = useState();
+  [contentValue, setContentValue] = useState();
+  [caloriesValue, setCaloriesValue] = useState();
+
+  const onSubmitHandler = (event) => {
+    event.preventDefault();
+    console.log({});
+  };
+  return (
+    <form onSubmit={onSubmitHandler}>
+      <label htmlFor="date">Date:</label>
+      <input type="date" name="date" id="date" onChange={onDateChangeHandler} />
+      <label htmlFor="meal">Meal:</label>
+      <select name="meal" id="meal" onChange={onMealChangeHandler}>
+        <option value="Breakfast">Breakfast</option>
+        <option value="Lunch">Lunch</option>
+        <option value="Dinner">Dinner</option>
+        <option value="Snack">Snack</option>
+      </select>
+
+      <label htmlFor="content">Content:</label>
+      <input
+        type="text"
+        name="content"
+        id="content"
+        onChange={onContentChangeHandler}
+      />
+
+      <label htmlFor="calories">Calories:</label>
+      <input
+        type="number"
+        name="calories"
+        id="calories"
+        onChange={onCaloriesChangeHandler}
+      />
+
+      <div className="footer">
+        <button>Add Record </button>
+      </div>
+    </form>
+  );
+}
+export default CaloriesRecordEdit;

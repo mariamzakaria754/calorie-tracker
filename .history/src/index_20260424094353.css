@@ -1,0 +1,16 @@
+:root {
+}
+
+body {
+  margin: auto;
+  max-width: 1024px;
+}
+
+#root {
+  justify-content: center;
+  border-inline: 1px solid var(--border);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}

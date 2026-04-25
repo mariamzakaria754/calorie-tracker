@@ -1,0 +1,17 @@
+.record {
+  border: 1px solid #00fff7;
+  border-radius: 3px;
+  list-style: none;
+  display: flex;
+  color: #ffffff;
+  justify-content: space-around;
+  padding: 0;
+  height: 40px;
+  align-items: center;
+  background-color: rgb(1, 63, 118);
+}
+
+.record-calories {
+  color: #9bffee;
+  font-weight: bold;
+}

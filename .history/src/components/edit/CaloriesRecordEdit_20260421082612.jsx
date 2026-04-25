@@ -1,0 +1,18 @@
+function caloriesRecordEdit() {
+  return (
+    <form>
+      <label>Date:</label>
+      <input type="date" />
+      <label>Meal:</label>
+      <select>
+        <option value="Breakfast">Breakfast</option>
+        <option value="Lunch">Lunch</option>
+        <option value="Dinner">Dinner</option>
+        <option value="Snack">Snack</option>
+      </select>
+
+      <label>Content:</label>
+    </form>
+  );
+}
+export default caloriesRecordEdit;

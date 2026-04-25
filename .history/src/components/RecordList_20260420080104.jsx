@@ -1,0 +1,36 @@
+import "./RecordList.css"
+
+function RecordList (props){
+
+      const records = [
+    {
+      date: new Date("2022-03-1"),
+      meal: "BreakFast",
+      content: "Eggs",
+      calories: "340",
+    },
+    {
+      date: new Date("2022-03-2"),
+      meal: "Lunch",
+      content: "chicken",
+      calories: "600",
+    },
+    {
+      date: new Date("2022-03-3"),
+      meal: "Dinner",
+      content: "cheese",
+      calories: "200",
+    },
+    {
+      date: new Date("2022-03-4"),
+      meal: "Snacks",
+      content: "chacolate",
+      calories: "500",
+    },
+  ];
+    return(
+
+
+    )
+}
+export default   RecordList;

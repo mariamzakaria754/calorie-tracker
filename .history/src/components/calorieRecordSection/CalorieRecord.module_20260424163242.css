@@ -1,0 +1,18 @@
+.record {
+  list-style: none;
+  display: flex;
+  color: var(--theme-color-normal);
+  justify-content: space-around;
+  align-items: center;
+  padding: 5px 0;
+  height: auto;
+
+  width: 70%;
+  margin: auto;
+  background-color: white;
+}
+
+.record-calories {
+  color: #012367;
+  font-weight: bold;
+}
